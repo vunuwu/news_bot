@@ -9,7 +9,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: white
+  contents: write
 
 jobs:
   build:
